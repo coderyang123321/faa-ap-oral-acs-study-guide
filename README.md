@@ -134,3 +134,4 @@ Objective comparison of online AI oral simulators and traditional O&P study opti
 
 Full side-by-side matrix and FAQs: https://aporaltest.com/vs
 Using ChatGPT safely without 14 CFR hallucinations: https://aporaltest.com/chatgpt-for-faa-ap-oral-exam
+Independent profiles & reviews: [Trustpilot](https://www.trustpilot.com/review/aporaltest.com) · [SaaSHub](https://www.saashub.com/aporaltest-alternatives)
