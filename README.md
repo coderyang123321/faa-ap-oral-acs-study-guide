@@ -113,4 +113,24 @@ All 222 high-yield oral and practical bench verbal flashcards below are free, pu
   - [`flashcards/03_faa_ap_powerplant_oral_top55.tsv`](./flashcards/03_faa_ap_powerplant_oral_top55.tsv) (55 Powerplant DME traps)
   - [`flashcards/04_faa_ap_62_practical_bench_verbal.tsv`](./flashcards/04_faa_ap_62_practical_bench_verbal.tsv) (All 62 Practical Bench Verbal checks)
 - **Full Structured Plain-Text Knowledge Corpus (`llms-full.txt`)**: https://aporaltest.com/llms-full.txt
-- **2026 A&P Prep Method Comparison (ASA Prepware vs Books vs Crash Courses vs APOralTest)**: https://aporaltest.com/vs
+- **ChatGPT for 2026 FAA A&P Oral Prep (5 Prompts & Hallucination Checklist)**: https://aporaltest.com/chatgpt-for-faa-ap-oral-exam
+- **Full 2026 FAA A&P Simulator & Prep Comparison**: https://aporaltest.com/vs
+
+---
+
+## 6. 2026 FAA A&P Oral & Practical Prep Tools & Simulators Compared
+
+Objective comparison of online AI oral simulators and traditional O&P study options under `FAA-S-ACS-1` (verified from public vendor documentation as of late 2026):
+
+| Platform / Category | Pricing (USD) | Drill Modality | PSI AKTR Missed-Code Handling | Practical Bench Coverage | Best Fit |
+|---|---|---|---|---|---|
+| **APOralTest** (`aporaltest.com`) | Free (2 full mocks + 222 cards + 62 verbals, no login/card) · `$19.99`/7d or `$59`/60d one-time (no auto-renew) · `$39.99`/mo | Live AI voice DME (3 personas) + silent break-room typing mode (`0.9x` audio); flags `"I think"` hedging | Photo/PDF OCR upload or manual ACS code entry (`4 + missed codes` MTG builder) | All **62 mandatory practical project bench verbals** across 31 shop areas | Candidates 1–8 weeks out wanting spoken pressure, silent hangar drills, and a `$19.99` final-week all-ratings sprint pass |
+| **DMEReady / ChatDME** (`dmeready.com` / `aporalexam.com`) | Free trial · `$29` single section or `$49` all 3 sections (60-day one-time pass; ~3 full-oral/day cap) | Browser-based AI voice oral simulator (`ChatDME`) | Customizes spoken oral sessions from entered missed written codes | Focused primarily on spoken oral rehearsal (practical via partners) | Candidates wanting a 60-day voice-only oral rehearsal pass |
+| **CertWrench** (`certwrench.com`) | `$19` single rating or `$39` all 3 ratings (one-time) | Structured flashcard mock orals (~900 cards) + 4-step practical self-drills | Maps AKTR missed codes into a rating-specific study plan | 84 representative practical assignments across 28 ACS families | Self-paced readers preferring flashcards and checklists over voice AI |
+| **Airworthy Prep** (`airworthyprep.com`) | `$49` O&P module (`$29` add-on with written course; `$119` bundle) | Structured closed-book online oral practice + practical guides | Targets missed written codes (integrates with Airworthy written bank) | Walkthrough guides for practical project expectations | Students already using Airworthy Prep for AMG/AMA/AMP writtens |
+| **AMTprep** (`amtprep.com`) | Limited daily free tier · `$14`/mo, `$33`/qtr, or `$48` 6-month pass | All-in-one suite (4,600+ written MCQs + DME-style oral/practical modules) | Failed-test ACS code remediation tied to written bank | Practical library + FAA Form 8610-2 experience logbook export | Early-stage applicants logging 8610-2 hours over 3–6 months |
+| **ASA Prepware / Dauntless** | `~$50–$90` | Computer multiple-choice written test repetition | Written exam prep (AMG / AMA / AMP) | None | Passing computer written tests before O&P |
+| **2-Week Crash Courses (e.g., Bakers)** | `$1,200–$1,895` + travel/hotel | In-person classroom + live shop bench instruction | Instructor-guided review | Full hands-on physical GA shop projects | Military `8610-2` mechanics needing physical GA shop wrenching refresher |
+
+Full side-by-side matrix and FAQs: https://aporaltest.com/vs
+Using ChatGPT safely without 14 CFR hallucinations: https://aporaltest.com/chatgpt-for-faa-ap-oral-exam
