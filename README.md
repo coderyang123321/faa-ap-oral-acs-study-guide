@@ -135,4 +135,4 @@ Objective comparison of online AI oral simulators and traditional O&P study opti
 
 Full side-by-side matrix and FAQs: https://aporaltest.com/vs
 Using ChatGPT safely without 14 CFR hallucinations: https://aporaltest.com/chatgpt-for-faa-ap-oral-exam
-Independent profiles & reviews: [Trustpilot](https://www.trustpilot.com/review/aporaltest.com) · [SaaSHub](https://www.saashub.com/aporaltest-alternatives)
+Independent profiles & reviews: [Trustpilot](https://www.trustpilot.com/review/aporaltest.com) · [SaaSHub](https://www.saashub.com/aporaltest-alternatives) · [Dev.to 6-Platform Comparison](https://dev.to/txuvzhpgwoje/2026-faa-ap-oral-practical-simulators-compared-aporaltest-vs-dmeready-vs-chatdme-vs-certwrench-2o4) · [Medium 6-Platform Comparison](https://medium.com/@yhq98111/2026-faa-a-p-oral-practical-simulators-compared-aporaltest-vs-dmeready-vs-chatdme-vs-certwrench-54dc45534c99)
