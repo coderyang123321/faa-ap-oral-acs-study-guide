@@ -95,7 +95,9 @@ All 222 high-yield oral and practical bench verbal flashcards below are free, pu
 ---
 
 ## Official FAA Source Documents
-- `FAA-S-ACS-1`: Aviation Mechanic General, Airframe, and Powerplant Airman Certification Standards
+- `FAA-S-ACS-1`: [Aviation Mechanic General, Airframe, and Powerplant Airman Certification Standards (PDF)](https://www.faa.gov/sites/faa.gov/files/Aviation_Mechanic_Certification_Standards.pdf)
+- `FAA MTG FAQs`: [Official FAA Mechanic Test Generator FAQs (PDF)](https://www.faa.gov/sites/faa.gov/files/Mechanic_Test_Generator_FAQs.pdf)
+- `FAA AMT Companion Guide`: [Aviation Mechanic ACS Companion Guide (PDF)](https://www.faa.gov/sites/faa.gov/files/Amt_acs_companion_guide.pdf)
 - `FAA-H-8083-30B`: Aviation Maintenance Technician Handbook — General
 - `FAA-H-8083-31B`: Aviation Maintenance Technician Handbook — Airframe
 - `FAA-H-8083-32B`: Aviation Maintenance Technician Handbook — Powerplant
