@@ -3,13 +3,20 @@
 A concise, citation-backed technical reference for U.S. FAA Airframe & Powerplant (`A&P`) mechanic applicants preparing for their Designated Mechanic Examiner (`DME`) Oral & Practical (`O&P`) checkride under **`FAA-S-ACS-1`** (Aviation Mechanic General, Airframe, and Powerplant Airman Certification Standards).
 
 > **Interactive Tools & Full Code Bank**
-> - **Oral Question Count & 70% Pass Calculator** (paste PSI AKTR codes): https://aporaltest.com/oral-exam-calculator
-> - **All 62 Mandatory Practical Project Verbal Questions** (31 shop areas): https://aporaltest.com/practical-verbal-questions
+> - **Free PSI AKTR & ACS Code Decoder** (upload photo/PDF or paste missed written codes): https://aporaltest.com/acs-code-decoder
+> - **Oral Question Count & 70% Pass Calculator** (MTG formula): https://aporaltest.com/oral-exam-calculator
+> - **All 40 FAA-S-ACS-1 Chapter Oral Hubs** (cited questions + live DME grading): https://aporaltest.com/subjects · [`FAA-S-ACS-1-40-SUBJECTS.md`](./FAA-S-ACS-1-40-SUBJECTS.md)
+> - **All 31 Hands-On Practical Project Guides & 62 Bench Verbals**: https://aporaltest.com/practical-projects · [`FAA-S-ACS-1-31-PRACTICAL-PROJECTS.md`](./FAA-S-ACS-1-31-PRACTICAL-PROJECTS.md) · https://aporaltest.com/practical-verbal-questions
+> - **Post-Written O&P Study Guides**:
+>   - https://aporaltest.com/how-to-study-for-ap-oral-and-practical-exam (7-Day vs. 30-Day Post-Prepware Plan)
+>   - https://aporaltest.com/jeppesen-vs-asa-ap-oral-study-guide (Jeppesen vs. ASA 2026 Comparison)
+>   - https://aporaltest.com/ap-oral-exam-non-native-english-esl-guide (ESL & Spoken Confidence Guide)
+>   - https://aporaltest.com/8610-2-ap-oral-prep (Military & FAA Form 8610-2 Experience Route)
+> - **Part 147 Free 5-Min Classroom Projector Warm-Up (No Login + Live QR Code)**: https://aporaltest.com/schools/class-activity
 > - **General / Airframe / Powerplant Oral Question Banks**:
 >   - https://aporaltest.com/general-oral-questions
 >   - https://aporaltest.com/airframe-oral-questions
 >   - https://aporaltest.com/powerplant-oral-questions
-> - **Military & FAA Form 8610-2 Experience Route Oral Prep Guide**: https://aporaltest.com/8610-2-ap-oral-prep
 > - **Free Printable 1-Page High-Yield Numbers & 14 CFR Trap Sheet**: https://aporaltest.com/study-guide
 
 ---
@@ -108,7 +115,8 @@ All 222 high-yield oral and practical bench verbal flashcards below are free, pu
 
 ## 5. Complete 40-Subject `FAA-S-ACS-1` Index & TSV Flashcards in This Repo
 
-- **All 40 FAA-S-ACS-1 Subjects & Handbook Chapters**: See [`FAA-S-ACS-1-40-SUBJECTS.md`](./FAA-S-ACS-1-40-SUBJECTS.md) (or search all 1,184 live codes at https://aporaltest.com/acs)
+- **All 40 FAA-S-ACS-1 Subjects & Handbook Chapters**: See [`FAA-S-ACS-1-40-SUBJECTS.md`](./FAA-S-ACS-1-40-SUBJECTS.md) (40 interactive chapter guides at https://aporaltest.com/subjects, or search all 1,184 live codes at https://aporaltest.com/acs)
+- **All 31 Practical Shop Projects & 62 Mandatory Bench Verbals**: See [`FAA-S-ACS-1-31-PRACTICAL-PROJECTS.md`](./FAA-S-ACS-1-31-PRACTICAL-PROJECTS.md) (31 interactive guides at https://aporaltest.com/practical-projects)
 - **Raw Importable Flashcard TSV Files** (Quizlet / Knowt / Anki compatible):
   - [`flashcards/01_faa_ap_general_oral_top50.tsv`](./flashcards/01_faa_ap_general_oral_top50.tsv) (50 General DME traps)
   - [`flashcards/02_faa_ap_airframe_oral_top55.tsv`](./flashcards/02_faa_ap_airframe_oral_top55.tsv) (55 Airframe DME traps)
@@ -137,4 +145,4 @@ Objective comparison of online AI oral simulators and traditional O&P study opti
 
 Full side-by-side matrix and FAQs: https://aporaltest.com/vs
 Using ChatGPT safely without 14 CFR hallucinations: https://aporaltest.com/chatgpt-for-faa-ap-oral-exam
-Independent profiles & reviews: [Trustpilot](https://www.trustpilot.com/review/aporaltest.com) · [SaaSHub](https://www.saashub.com/aporaltest-alternatives) · [Dev.to 6-Platform Comparison](https://dev.to/txuvzhpgwoje/2026-faa-ap-oral-practical-simulators-compared-aporaltest-vs-dmeready-vs-chatdme-vs-certwrench-2o4) · [Medium 6-Platform Comparison](https://medium.com/@yhq98111/2026-faa-a-p-oral-practical-simulators-compared-aporaltest-vs-dmeready-vs-chatdme-vs-certwrench-54dc45534c99)
+Independent profiles & reviews: [Trustpilot](https://www.trustpilot.com/review/aporaltest.com) · [SaaSHub](https://www.saashub.com/aporaltest-alternatives) · [Dev.to 6-Platform Comparison](https://dev.to/txuvzhpgwoje/2026-faa-ap-oral-practical-simulators-compared-aporaltest-vs-dmeready-vs-chatdme-vs-certwrench-2o4) · [Medium 6-Platform Comparison](https://medium.com/@yhq98111/2026-faa-a-p-oral-practical-simulators-compared-aporaltest-vs-dmeready-vs-chatdme-vs-certwrench-54dc45534c99) · [Dev.to PSI AKTR ACS Code Decoder Guide](https://dev.to/txuvzhpgwoje/how-to-decode-missed-psi-written-acs-codes-for-your-2026-faa-ap-oral-practical-exam-47on) · [Medium PSI AKTR ACS Code Decoder Guide](https://medium.com/@yhq98111/how-to-decode-missed-psi-written-acs-codes-for-your-2026-faa-a-p-oral-practical-exam-98f2219af71e)
