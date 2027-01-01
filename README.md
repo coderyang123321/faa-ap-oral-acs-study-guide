@@ -1,4 +1,4 @@
-# FAA A&P Oral & Practical (O&P) Study Guide — 2026 `FAA-S-ACS-1` Reference
+# FAA A&P Oral & Practical (O&P) Study Guide — 2027 `FAA-S-ACS-1` Reference
 
 A concise, citation-backed technical reference for U.S. FAA Airframe & Powerplant (`A&P`) mechanic applicants preparing for their Designated Mechanic Examiner (`DME`) Oral & Practical (`O&P`) checkride under **`FAA-S-ACS-1`** (Aviation Mechanic General, Airframe, and Powerplant Airman Certification Standards).
 
@@ -9,7 +9,7 @@ A concise, citation-backed technical reference for U.S. FAA Airframe & Powerplan
 > - **All 31 Hands-On Practical Project Guides & 62 Bench Verbals**: https://aporaltest.com/practical-projects · [`FAA-S-ACS-1-31-PRACTICAL-PROJECTS.md`](./FAA-S-ACS-1-31-PRACTICAL-PROJECTS.md) · https://aporaltest.com/practical-verbal-questions
 > - **Post-Written O&P Study Guides**:
 >   - https://aporaltest.com/how-to-study-for-ap-oral-and-practical-exam (7-Day vs. 30-Day Post-Prepware Plan)
->   - https://aporaltest.com/jeppesen-vs-asa-ap-oral-study-guide (Jeppesen vs. ASA 2026 Comparison)
+>   - https://aporaltest.com/jeppesen-vs-asa-ap-oral-study-guide (Jeppesen vs. ASA 2027 Comparison)
 >   - https://aporaltest.com/ap-oral-exam-non-native-english-esl-guide (ESL & Spoken Confidence Guide)
 >   - https://aporaltest.com/8610-2-ap-oral-prep (Military & FAA Form 8610-2 Experience Route)
 > - **Part 147 Free 5-Min Classroom Projector Warm-Up (No Login + Live QR Code)**: https://aporaltest.com/schools/class-activity
@@ -85,7 +85,7 @@ Most A&P candidates score 85–95% on Prepware multiple-choice tests and still f
 
 ---
 
-## 4. Free 2026 `FAA-S-ACS-1` Flashcard Decks (Anki · Quizlet · Knowt) & Visual Cheat Sheets
+## 4. Free 2027 `FAA-S-ACS-1` Flashcard Decks (Anki · Quizlet · Knowt) & Visual Cheat Sheets
 
 All 222 high-yield oral and practical bench verbal flashcards below are free, public, and tagged by exact `FAA-S-ACS-1` code with `14 CFR` / `FAA-H-8083` citations:
 
@@ -96,7 +96,7 @@ All 222 high-yield oral and practical bench verbal flashcards below are free, pu
 | **Powerplant Oral — Top 55 DME Traps** | 55 | [Download `.apkg`](https://aporaltest.com/anki/03_faa_ap_powerplant_oral_top55.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/431969944) | [Quizlet](https://quizlet.com/1250526007/2026-faa-s-acs-1-ap-powerplant-oral-exam-top-55-dme-traps-flash-cards/) | [Knowt](https://knowt.com/flashcards/d9a4c02e-f9b5-4d12-99dc-843d6cdb7dd7) |
 | **Practical Bench Verbal — All 62 Checks** | 62 | [Download `.apkg`](https://aporaltest.com/anki/04_faa_ap_62_practical_bench_verbal.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1378338681) | [Quizlet](https://quizlet.com/1250526555/2026-faa-s-acs-1-ap-practical-project-verbal-questions-all-62-shop-bench-checks-flash-cards/) | [Knowt](https://knowt.com/flashcards/14406012-b343-47e0-beda-674e30d06015) |
 
-- **Visual 2026 A&P O&P Cheat Sheets (Pinterest Board)**: https://www.pinterest.com/yhq98111/2026-faa-ap-op-cheat-sheets-faa-s-acs-1/
+- **Visual 2027 A&P O&P Cheat Sheets (Pinterest Board)**: https://www.pinterest.com/yhq98111/2026-faa-ap-op-cheat-sheets-faa-s-acs-1/
 - **Full Printable Trap Sheet + Direct `.apkg` Downloads**: https://aporaltest.com/study-guide
 
 ---
@@ -123,14 +123,14 @@ All 222 high-yield oral and practical bench verbal flashcards below are free, pu
   - [`flashcards/03_faa_ap_powerplant_oral_top55.tsv`](./flashcards/03_faa_ap_powerplant_oral_top55.tsv) (55 Powerplant DME traps)
   - [`flashcards/04_faa_ap_62_practical_bench_verbal.tsv`](./flashcards/04_faa_ap_62_practical_bench_verbal.tsv) (All 62 Practical Bench Verbal checks)
 - **Full Structured Plain-Text Knowledge Corpus (`llms-full.txt`)**: https://aporaltest.com/llms-full.txt
-- **ChatGPT for 2026 FAA A&P Oral Prep (5 Prompts & Hallucination Checklist)**: https://aporaltest.com/chatgpt-for-faa-ap-oral-exam
-- **Full 2026 FAA A&P Simulator & Prep Comparison**: https://aporaltest.com/vs
+- **ChatGPT for 2027 FAA A&P Oral Prep (5 Prompts & Hallucination Checklist)**: https://aporaltest.com/chatgpt-for-faa-ap-oral-exam
+- **Full 2027 FAA A&P Simulator & Prep Comparison**: https://aporaltest.com/vs
 
 ---
 
-## 6. 2026 FAA A&P Oral & Practical Prep Tools & Simulators Compared
+## 6. 2027 FAA A&P Oral & Practical Prep Tools & Simulators Compared
 
-Objective comparison of online AI oral simulators and traditional O&P study options under `FAA-S-ACS-1` (verified from public vendor documentation as of late 2026):
+Objective comparison of online AI oral simulators and traditional O&P study options under `FAA-S-ACS-1` (verified from public vendor documentation as of January 2027):
 
 | Platform / Category | Pricing (USD) | Drill Modality | PSI AKTR Missed-Code Handling | Practical Bench Coverage | Best Fit |
 |---|---|---|---|---|---|
